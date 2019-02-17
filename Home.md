@@ -5,12 +5,13 @@
 #### Build Requirements: Maven and Java JDK 1.8 or greater installed. 
 
 ### Quick start
-First, cd to your home root directory and create a directory `CLAS12ANA` to store local histograms and a directory `clas12` to store the git repo.  Then clone the repo. 
+First, cd to your home root directory and create a directory `CLAS12ANA` to store local histograms and a directory `clas12` to store the git repo.  Then clone the repo: 
 ```tcsh
 mkdir CLAS12ANA
 mkdir clas12
 cd clas12
 git clone git@github.com:forcar/clas12ana.git
+cp -pR clas12/clas12ana/files CLAS12ANA
 ````
 If you want to test the application immediately without rebuilding, edit your .login or .cshrc and add the following alias:
 ````tcsh
