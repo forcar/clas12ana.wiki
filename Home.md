@@ -1,4 +1,4 @@
-# **ECana**  
+# **ECAna**  
 
 ### Purpose: Monitoring and analysis of PCAL/EC calibration. 
 #### Usage: `ecana <analysis tab>` 
@@ -25,7 +25,7 @@ cd clas12ana
 If the build is successful a new jar will be located in `lib/clas12ana-3.0-jar-with-dependencies.jar`
 ### Running ECana
 
-Currently ECana is launched with a single argument specifying the analysis tab to be loaded, for example:
+Currently ECAna is launched with a single argument specifying the analysis tab to be loaded, for example:
 `````tcsh
 ecana ECpi0
 `````
