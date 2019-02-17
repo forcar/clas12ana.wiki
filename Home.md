@@ -23,12 +23,13 @@ cd clas12ana
 ./build.sh
 ````
 If the build is successful a new jar will be located in `lib/clas12ana-3.0-jar-with-dependencies.jar`
-### Running ECana
+### Running ECAna
 
 Currently ECAna is launched with a single argument specifying the analysis tab to be loaded, for example:
 `````tcsh
 ecana ECpi0
 `````
+Below are the currently available analysis tabs
 *  #### ECsf: Electron sampling fraction
 *  #### ECmip: Minimum ionizing tracks (pions or cosmic muons)
 *  #### ECpi0: Two-photon decays of pizero mesons
