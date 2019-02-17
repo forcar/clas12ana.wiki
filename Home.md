@@ -7,6 +7,7 @@
 ### Quick start
 First, cd to your home root directory and create a directory `CLAS12ANA` to store local histograms and a directory `clas12` to store the git repo.  Then clone the repo: 
 ```tcsh
+cd $HOME
 mkdir CLAS12ANA
 mkdir clas12
 cd clas12
