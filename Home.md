@@ -1,6 +1,6 @@
 # **ECAna**  
 
-### Purpose: Monitoring and analysis of PCAL/EC calibration. 
+### Purpose: Analysis and timeline monitoring of PCAL/EC calibration. 
 #### Usage: `ecana <analysis tab>` 
 #### Build Requirements: Maven and Java JDK 1.8 or greater installed. 
 
