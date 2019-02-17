@@ -1,9 +1,9 @@
-## **ECana**  
+# **ECana**  
+
+### Purpose: Monitoring and analysis of PCAL/EC calibration. 
+### Usage: `ecana <analysis tab>` 
 
 ***
-
-## Purpose: Monitoring and analysis of PCAL/EC calibration. 
-## Usage: `ecana <analysis tab>` 
 
 ### Analysis Tabs
 #### ECsf: Electron sampling fraction
