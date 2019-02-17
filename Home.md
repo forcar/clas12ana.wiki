@@ -30,7 +30,7 @@ Currently ECAna is launched with a single argument specifying the analysis tab t
 ecana ECpi0
 `````
 Below are the currently available analysis tabs
-*  #### ECsf: Electron sampling fraction
-*  #### ECmip: Minimum ionizing tracks (pions or cosmic muons)
-*  #### ECpi0: Two-photon decays of pizero mesons
-*  #### ECt: Timing calibration
+*  #### [ECsf](https://github.com/forcar/clas12ana/blob/master/src/main/java/org/clas/analysis/ECsf.java): Electron sampling fraction
+*  #### [ECmip](https://github.com/forcar/clas12ana/blob/master/src/main/java/org/clas/analysis/ECmip.java): Minimum ionizing tracks (pions or cosmic muons)
+*  #### [ECpi0](https://github.com/forcar/clas12ana/blob/master/src/main/java/org/clas/analysis/ECpi0.java): Two-photon decays of pizero mesons
+*  #### [ECt](https://github.com/forcar/clas12ana/blob/master/src/main/java/org/clas/analysis/ECt.java): Timing calibration
