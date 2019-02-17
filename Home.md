@@ -11,7 +11,7 @@ mkdir CLAS12ANA
 mkdir clas12
 cd clas12
 git clone git@github.com:forcar/clas12ana.git
-cp -pR clas12/clas12ana/files CLAS12ANA
+cp -pR ~/clas12/clas12ana/files ~/CLAS12ANA
 ````
 If you want to test the application immediately without rebuilding, edit your .login or .cshrc and add the following alias:
 ````tcsh
