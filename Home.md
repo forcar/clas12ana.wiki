@@ -36,3 +36,4 @@ Below are the currently available analysis tabs
 *  #### [ECmip](https://github.com/forcar/clas12ana/blob/master/src/main/java/org/clas/analysis/ECmip.java): Minimum ionizing tracks (pions or cosmic muons)
 *  #### [ECpi0](https://github.com/forcar/clas12ana/blob/master/src/main/java/org/clas/analysis/ECpi0.java): Two-photon decays of pizero mesons
 *  #### [ECt](https://github.com/forcar/clas12ana/blob/master/src/main/java/org/clas/analysis/ECt.java): Timing calibration
+*  #### [ECperf] (https://github.com/forcar/clas12ana/blob/master/src/main/java/org/clas/analysis/ECperf.java): Overall ECAL performance studies
