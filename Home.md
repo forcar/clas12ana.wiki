@@ -37,3 +37,8 @@ Below are the currently available analysis tabs
 *  #### [ECpi0](https://github.com/forcar/clas12ana/blob/master/src/main/java/org/clas/analysis/ECpi0.java): Two-photon decays of pizero mesons
 *  #### [ECt](https://github.com/forcar/clas12ana/blob/master/src/main/java/org/clas/analysis/ECt.java): Timing calibration
 *  #### [ECperf](https://github.com/forcar/clas12ana/blob/master/src/main/java/org/clas/analysis/ECperf.java): Overall ECAL performance studies
+
+Data structures are created from HIPO banks in the Event class.  These structures use the Particle class as a container to associate REC::Calorimeter and ECAL::clusters elements with REC:Particle elements.
+
+*  #### [Event](https://github.com/forcar/clas12ana/blob/master/src/main/java/org/clas/tools/Event.java): Associates PID with ECAL elements.
+ 
